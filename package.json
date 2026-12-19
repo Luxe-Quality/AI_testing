@@ -1,0 +1,26 @@
+{
+  "name": "grog_testing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:unit": "playwright test tests/evaluator-unit.spec.ts",
+    "test:ai": "playwright test tests/default-test.spec.ts tests/parametric-test.spec.ts tests/advanced-ai.spec.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "dotenv": "^18.0.10",
+    "groq-sdk": "^1.6.0"
+  }
+}
